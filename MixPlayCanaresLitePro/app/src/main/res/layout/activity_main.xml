@@ -129,8 +129,8 @@
                         android:layout_gravity="top|end"
                         android:layout_marginTop="4dp"
                         android:layout_marginEnd="4dp"
-                        android:pivotX="9dp"
-                        android:pivotY="9dp"
+                        android:pivotX="0.5"
+                        android:pivotY="0.5"
                         android:rotation="8"
                         android:src="@drawable/tonearm"
                         android:contentDescription="Braço Deck A" />
@@ -371,8 +371,8 @@
                         android:layout_gravity="top|end"
                         android:layout_marginTop="4dp"
                         android:layout_marginEnd="4dp"
-                        android:pivotX="9dp"
-                        android:pivotY="9dp"
+                        android:pivotX="0.5"
+                        android:pivotY="0.5"
                         android:rotation="8"
                         android:src="@drawable/tonearm"
                         android:contentDescription="Braço Deck B" />
