@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_dark"
+    android:keepScreenOn="true"
+    android:padding="6dp">
+
+    <!-- HEADER WITH FIXED LOGO -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@color/panel_dark"
+        android:paddingHorizontal="12dp"
+        android:layout_marginBottom="6dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="REGGAE EDITION"
+            android:textColor="@color/reggae_yellow"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/imgLogo"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:src="@drawable/logo_mix_play_canares"
+            android:scaleType="fitCenter"
+            android:contentDescription="Mix Play Canares Logo" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="LITE PRO v1.5"
+            android:textColor="@color/reggae_green"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- MAIN 3-COLUMN RESPONSIVE AREA -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <!-- DECK A (GREEN) -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:background="@color/reggae_green_dark"
+            android:padding="6dp"
+            android:layout_marginEnd="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="DECK A"
+                    android:textColor="@color/reggae_green"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+                <Button
+                    android:id="@+id/btnLabelModeA"
+                    android:layout_width="wrap_content"
+                    android:layout_height="30dp"
+                    android:text="SELO: CENTRO"
+                    android:textSize="9sp"
+                    android:backgroundTint="#1B5E20"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginEnd="4dp" />
+                <Button
+                    android:id="@+id/btnLoadA"
+                    android:layout_width="wrap_content"
+                    android:layout_height="30dp"
+                    android:text="+ MÚSICA"
+                    android:textSize="10sp"
+                    android:backgroundTint="@color/reggae_green"
+                    android:textColor="#000000" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txtTrackA"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nenhuma faixa carregada"
+                android:textColor="@color/text_secondary"
+                android:textSize="10sp"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:layout_marginTop="2dp" />
+
+            <!-- Platter + Tonearm + Vertical VU -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <FrameLayout
+                    android:layout_width="116dp"
+                    android:layout_height="116dp"
+                    android:layout_marginEnd="8dp">
+                    <ImageView
+                        android:id="@+id/vinylA"
+                        android:layout_width="108dp"
+                        android:layout_height="108dp"
+                        android:layout_gravity="center"
+                        android:src="@drawable/vinyl_disc_green_center"
+                        android:contentDescription="Disco Vinil Deck A" />
+                    <ImageView
+                        android:id="@+id/armA"
+                        android:layout_width="18dp"
+                        android:layout_height="74dp"
+                        android:layout_gravity="top|end"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:pivotX="9dp"
+                        android:pivotY="9dp"
+                        android:rotation="8"
+                        android:src="@drawable/tonearm"
+                        android:contentDescription="Braço Deck A" />
+                </FrameLayout>
+
+                <ProgressBar
+                    android:id="@+id/vuA"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="14dp"
+                    android:layout_height="96dp"
+                    android:max="100"
+                    android:progress="0"
+                    android:rotation="-90"
+                    android:progressTint="@color/reggae_green"
+                    android:progressBackgroundTint="#263238" />
+            </LinearLayout>
+
+            <!-- Big finger-friendly transport -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <Button
+                    android:id="@+id/btnPlayA"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1.2"
+                    android:text="PLAY / PAUSE"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="@color/reggae_green"
+                    android:textColor="#000000"
+                    android:layout_marginEnd="3dp" />
+                <Button
+                    android:id="@+id/btnStopA"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="0.8"
+                    android:text="STOP"
+                    android:textSize="11sp"
+                    android:backgroundTint="#37474F"
+                    android:textColor="#FFFFFF" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="3dp">
+                <Button
+                    android:id="@+id/btnBrakeA"
+                    android:layout_width="0dp"
+                    android:layout_height="36dp"
+                    android:layout_weight="1"
+                    android:text="FREIO"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="@color/reggae_yellow"
+                    android:textColor="#000000"
+                    android:layout_marginEnd="3dp" />
+                <Button
+                    android:id="@+id/btnEchoA"
+                    android:layout_width="0dp"
+                    android:layout_height="36dp"
+                    android:layout_weight="1"
+                    android:text="ECO DUB"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="#FF6D00"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginEnd="3dp" />
+                <Button
+                    android:id="@+id/btnLockA"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:text="🔓"
+                    android:textSize="12sp"
+                    android:backgroundTint="#263238"
+                    android:textColor="#FFFFFF" />
+            </LinearLayout>
+
+            <SeekBar
+                android:id="@+id/seekVolA"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="100"
+                android:progress="100"
+                android:layout_marginTop="2dp" />
+        </LinearLayout>
+
+        <!-- CENTER: UNLIMITED SCROLLABLE JINGLE PADS + FOLDER LOADER + CROSSFADER -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1.15"
+            android:orientation="vertical"
+            android:background="@color/panel_dark"
+            android:padding="6dp"
+            android:layout_marginHorizontal="2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="4dp">
+                <Button
+                    android:id="@+id/btnAddFolder"
+                    android:layout_width="0dp"
+                    android:layout_height="34dp"
+                    android:layout_weight="1.3"
+                    android:text="+ ABRIR PASTA / VINHETAS"
+                    android:textSize="9sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="@color/reggae_yellow"
+                    android:textColor="#000000"
+                    android:layout_marginEnd="4dp" />
+                <Button
+                    android:id="@+id/btnStopAllPads"
+                    android:layout_width="0dp"
+                    android:layout_height="34dp"
+                    android:layout_weight="0.7"
+                    android:text="PARAR TODAS"
+                    android:textSize="9sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="@color/reggae_red"
+                    android:textColor="#FFFFFF" />
+            </LinearLayout>
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:fillViewport="true">
+                <GridLayout
+                    android:id="@+id/padsContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="2"
+                    android:alignmentMode="alignMargins"
+                    android:useDefaultMargins="true" />
+            </ScrollView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CROSSFADER (A ◄──► B)"
+                android:textColor="@color/reggae_yellow"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginTop="4dp" />
+
+            <SeekBar
+                android:id="@+id/seekCrossfader"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="100"
+                android:progress="50" />
+        </LinearLayout>
+
+        <!-- DECK B (RED) -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:background="@color/reggae_red_dark"
+            android:padding="6dp"
+            android:layout_marginStart="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="DECK B"
+                    android:textColor="@color/reggae_red"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+                <Button
+                    android:id="@+id/btnLabelModeB"
+                    android:layout_width="wrap_content"
+                    android:layout_height="30dp"
+                    android:text="SELO: FULL"
+                    android:textSize="9sp"
+                    android:backgroundTint="#880E4F"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginEnd="4dp" />
+                <Button
+                    android:id="@+id/btnLoadB"
+                    android:layout_width="wrap_content"
+                    android:layout_height="30dp"
+                    android:text="+ MÚSICA"
+                    android:textSize="10sp"
+                    android:backgroundTint="@color/reggae_red"
+                    android:textColor="#FFFFFF" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txtTrackB"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nenhuma faixa carregada"
+                android:textColor="@color/text_secondary"
+                android:textSize="10sp"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:layout_marginTop="2dp" />
+
+            <!-- Platter + Tonearm + Vertical VU -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <FrameLayout
+                    android:layout_width="116dp"
+                    android:layout_height="116dp"
+                    android:layout_marginEnd="8dp">
+                    <ImageView
+                        android:id="@+id/vinylB"
+                        android:layout_width="108dp"
+                        android:layout_height="108dp"
+                        android:layout_gravity="center"
+                        android:src="@drawable/vinyl_disc_red_full"
+                        android:contentDescription="Disco Vinil Deck B" />
+                    <ImageView
+                        android:id="@+id/armB"
+                        android:layout_width="18dp"
+                        android:layout_height="74dp"
+                        android:layout_gravity="top|end"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:pivotX="9dp"
+                        android:pivotY="9dp"
+                        android:rotation="8"
+                        android:src="@drawable/tonearm"
+                        android:contentDescription="Braço Deck B" />
+                </FrameLayout>
+
+                <ProgressBar
+                    android:id="@+id/vuB"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="14dp"
+                    android:layout_height="96dp"
+                    android:max="100"
+                    android:progress="0"
+                    android:rotation="-90"
+                    android:progressTint="@color/reggae_red"
+                    android:progressBackgroundTint="#263238" />
+            </LinearLayout>
+
+            <!-- Big finger-friendly transport -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <Button
+                    android:id="@+id/btnPlayB"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1.2"
+                    android:text="PLAY / PAUSE"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="@color/reggae_red"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginEnd="3dp" />
+                <Button
+                    android:id="@+id/btnStopB"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="0.8"
+                    android:text="STOP"
+                    android:textSize="11sp"
+                    android:backgroundTint="#37474F"
+                    android:textColor="#FFFFFF" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="3dp">
+                <Button
+                    android:id="@+id/btnBrakeB"
+                    android:layout_width="0dp"
+                    android:layout_height="36dp"
+                    android:layout_weight="1"
+                    android:text="FREIO"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="@color/reggae_yellow"
+                    android:textColor="#000000"
+                    android:layout_marginEnd="3dp" />
+                <Button
+                    android:id="@+id/btnEchoB"
+                    android:layout_width="0dp"
+                    android:layout_height="36dp"
+                    android:layout_weight="1"
+                    android:text="ECO DUB"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="#FF6D00"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginEnd="3dp" />
+                <Button
+                    android:id="@+id/btnLockB"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:text="🔓"
+                    android:textSize="12sp"
+                    android:backgroundTint="#263238"
+                    android:textColor="#FFFFFF" />
+            </LinearLayout>
+
+            <SeekBar
+                android:id="@+id/seekVolB"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="100"
+                android:progress="100"
+                android:layout_marginTop="2dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
