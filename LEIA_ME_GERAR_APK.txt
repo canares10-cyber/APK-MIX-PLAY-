@@ -1,0 +1,20 @@
+MIX PLAY CANARES LITE PRO v1.5 - PROJETO ANDROID COMPLETO
+==========================================================
+
+Esta pasta ja contem todo o projeto Android pronto (incluindo a logo em:
+app/src/main/res/drawable/logo_mix_play_canares.png).
+
+OPCAO 1 - GERAR APK PELO NAVEGADOR (GITHUB ACTIONS - MAIS PRATICO):
+1. Crie uma conta gratis em https://github.com
+2. Clique em "New repository" (ex: mix-play-canares-lite) e crie o repositorio.
+3. Envie todos os arquivos de dentro da pasta "MixPlayCanaresLitePro".
+4. Clique na aba "Actions" > "Build APK Mix Play Canares Lite Pro" > "Run workflow".
+5. Quando ficar verde, clique no build e baixe "MixPlayCanaresLitePro-APK".
+6. Dentro do zip baixado estara o arquivo "app-debug.apk" pronto para instalar no celular ou tablet Android.
+
+OPCAO 2 - GERAR APK NO WINDOWS (ANDROID STUDIO):
+1. Abra o Android Studio.
+2. Clique em "Open" e selecione a pasta "MixPlayCanaresLitePro".
+3. Aguarde o Gradle sincronizar os arquivos.
+4. No menu superior, clique em: Build > Build Bundle(s) / APK(s) > Build APK(s).
+5. Quando terminar, clique em "locate" para pegar o arquivo app-debug.apk.

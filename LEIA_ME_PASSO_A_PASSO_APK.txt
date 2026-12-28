@@ -1,0 +1,51 @@
+MIX PLAY CANARES LITE PRO v1.5 - MANUAL COMPLETO PARA GERAR O APK
+==================================================================
+
+A sua logomarca oficial JA ESTA EMBUTIDA dentro deste projeto em:
+app/src/main/res/drawable/logo_mix_play_canares.png
+
+Ela aparecera:
+1. Destacada no topo central da tela principal do aplicativo.
+2. Como icone oficial do app na tela inicial do celular e do tablet.
+
+------------------------------------------------------------------
+OPCAO 1 - PELO NAVEGADOR NO GITHUB (MAIS FACIL - NAO PRECISA INSTALAR NADA)
+------------------------------------------------------------------
+1. Extraia (descompacte) o arquivo ZIP no seu computador.
+2. Acesse https://github.com e faca login (ou crie uma conta gratis).
+3. Clique no botao verde "New" (ou "+ > New repository").
+4. De um nome (ex: mix-play-canares-lite), deixe como "Public" ou "Private" e clique em "Create repository".
+5. Na tela do repositorio, clique em "uploading an existing file".
+6. Abra a pasta "MixPlayCanaresLitePro" no seu computador, selecione TODOS os arquivos e pastas de dentro dela (incluindo a pasta oculta .github, app, settings.gradle.kts, build.gradle.kts, gradle.properties) e arraste para o GitHub.
+7. Clique no botao verde "Commit changes" e aguarde o envio terminar.
+8. Clique na aba "Actions" no menu superior do repositorio.
+9. Clique em "Build APK Mix Play Canares Lite Pro" no lado esquerdo.
+10. Se ainda nao estiver rodando, clique no botao "Run workflow" > "Run workflow".
+11. Aguarde cerca de 2 a 4 minutos ate aparecer o sinal VERDE.
+12. Clique no nome do build que ficou verde, role ate "Artifacts" e clique em "MixPlayCanaresLitePro-APK" para baixar.
+13. Extraia esse ZIP baixado: la dentro esta o "app-debug.apk"!
+14. Envie o "app-debug.apk" para o celular ou tablet (via cabo USB ou WhatsApp/Drive), toque nele para instalar e teste.
+
+------------------------------------------------------------------
+OPCAO 2 - PELO ANDROID STUDIO NO WINDOWS
+------------------------------------------------------------------
+1. Baixe e instale o Android Studio em https://developer.android.com/studio
+2. Extraia (descompacte) o arquivo ZIP no seu computador.
+3. Abra o Android Studio > clique em "Open".
+4. Selecione a pasta "MixPlayCanaresLitePro" e clique em OK.
+5. Aguarde alguns minutos ate a barra inferior terminar o "Gradle Sync".
+6. No menu superior, clique em: Build > Build Bundle(s) / APK(s) > Build APK(s).
+7. Quando aparecer a notificacao "APK(s) generated successfully", clique em "locate".
+8. Voce vera o arquivo "app-debug.apk" pronto para instalar no celular ou tablet Android.
+
+------------------------------------------------------------------
+COMO TESTAR NO CELULAR / TABLET
+------------------------------------------------------------------
+- Ao abrir o app, ele trava automaticamente na horizontal (paisagem) para encaixar em celular e tablet.
+- DECK A (Verde) e DECK B (Vermelho): toque em "+ MUSICA" para escolher um audio do aparelho.
+- Botao "SELO: CENTRO / FULL": alterna entre selo pequeno no centro do vinil ou selo completo no disco.
+- Os bracos metalicos acompanham o andamento da musica ate o final do disco.
+- Os VUs verticais reagem enquanto cada deck toca.
+- Botoes "FREIO" e "ECO DUB": finalizam a musica com desaceleracao do vinil ou fade-out estilo dub.
+- Botao cadeado: trava o deck para nao trocar a musica sem querer enquanto estiver tocando.
+- Centro: toque em "+ ABRIR PASTA / VINHETAS" para escolher uma pasta com suas vinhetas e carregar quantas quiser!
